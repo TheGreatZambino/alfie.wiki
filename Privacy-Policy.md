@@ -66,7 +66,11 @@ Alfie Track uses [TelemetryDeck](https://telemetrydeck.com), a privacy-focused a
 
 If you haven't subscribed to Alfie Track Plus, Alfie Track shows banner ads served by Google AdMob — but only on the Nutrition and Workouts tabs. Finances and Overview never show ads, regardless of subscription status.
 
-Google's AdMob SDK may use device or advertising identifiers to select and measure ads. On first launch of an ad-eligible screen, iOS may prompt you for App Tracking Transparency permission; declining still shows ads, just less targeted ones. See [Google's advertising policy](https://policies.google.com/technologies/ads) for how Google itself handles that data.
+Google's AdMob SDK may use a device or advertising identifier to personalize and measure those ads — this is considered "tracking" under Apple's App Tracking Transparency (ATT) framework, so iOS will prompt you for permission the first time you reach an ad-eligible screen. Declining still shows ads, just less targeted ones.
+
+> This identifier is tied to your device for advertising purposes only — it is **never linked to your identity, your Alfie Track account, or any finance, workout, or nutrition data** you log in the app.
+
+See [Google's advertising policy](https://policies.google.com/technologies/ads) for how Google itself handles that data.
 
 ## 9. Subscriptions & payment
 
@@ -82,7 +86,7 @@ We do not sell your data. We do not share your finance, workout, nutrition, or h
 | Apple (Sign in with Apple) | Account sign-in | Name, stable user identifier |
 | Apple (StoreKit) | Subscription billing | Purchase & payment info — Apple only |
 | TelemetryDeck | Anonymous usage analytics | Anonymous device signal, no content |
-| Google AdMob | Displaying ads (free tier) | Device/ad identifiers, ad interactions |
+| Google AdMob | Displaying & personalizing ads (free tier) | Device/ad identifier (with your ATT permission), ad interactions — never your identity or in-app data |
 
 ## 11. Retention & deletion
 
