@@ -1,6 +1,6 @@
 # Alfie Track Privacy Policy
 
-**Last updated:** September 23, 2026
+**Last updated:** December 22nd, 2026
 
 Alfie Track is a personal budgeting, workout, and nutrition app built by an independent developer. This page explains what data Alfie Track collects, why, and how it's handled — in plain terms, matching what the app actually does.
 
@@ -27,9 +27,11 @@ Alfie Track helps you track your finances, workouts, and nutrition in one app. I
 
 When you use Alfie Track, you may enter:
 
-- **Finance data** — income, bills, spending categories, transactions, and savings/investment balances you enter manually.
+- **Finance data** — income, bills, spending categories, transactions, retirement planning, and savings/investment balances you enter manually.
 - **Workout data** — exercise templates, logged sets, and workout sessions you create.
 - **Nutrition data** — food entries, either typed in, searched, or scanned via barcode.
+- **Books data** — book tracking, goal entries.
+- **Restaurants data** — local restaurants, review scores, notes.
 - **Account basics** — your name and a stable identifier from Sign in with Apple, used only to keep your account signed in on this device.
 
 None of this is sent to a server we operate — Alfie Track has no backend of its own. It's stored on your device and synced across your devices using your personal iCloud account, exactly like Apple's own apps (Notes, Reminders) do.
