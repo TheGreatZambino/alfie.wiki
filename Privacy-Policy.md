@@ -1,8 +1,8 @@
-# Alfie Track Privacy Policy
+# Alfiebit Privacy Policy
 
-**Last updated:** December 22nd, 2026
+**Last updated:** December 25th, 2026
 
-Alfie Track is a personal budgeting, workout, and nutrition app built by an independent developer. This page explains what data Alfie Track collects, why, and how it's handled — in plain terms, matching what the app actually does.
+Alfiebit is a personal budgeting, workout, and nutrition app built by a single developer (me). This page explains what data Alfiebit collects, why, and how it's handled — in plain terms, matching what the app actually does.
 
 ## Table of Contents
 1. [Overview](#1-overview)
